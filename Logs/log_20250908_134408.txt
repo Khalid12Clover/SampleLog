@@ -1,0 +1,4 @@
+ApplicationName	Date	Error	Uptime	Downtime	User	URLHit
+SampleApp	2025-09-08 13:44:08	None	5h	0h	User1	/home/index
+SampleApp	2025-09-08 13:44:08	NullReferenceException	3h	2h	User2	/api/data
+SampleApp	2025-09-08 13:44:08	TimeoutException	4h	1h	User3	/home/about
